@@ -472,9 +472,26 @@ html.js .hero.is-in .shot {
   .four > .item,
   #engage .four > .item { grid-column: span 2; }
   .hero h1 { font-size: 13vw; }
-  .headline-line:nth-child(2) { font-size: 0.83em; }
-  .action { font-size: 1.5em; }
-  .film { aspect-ratio: 2.05; }
+  .headline-line:nth-child(2) { font-size: 0.78em; letter-spacing: -0.055em; }
+  .action {
+    font-size: 1.28em;
+    justify-content: flex-start;
+    gap: 0.35em;
+  }
+  .arrow { font-size: 0.42em; }
+  .film {
+    aspect-ratio: auto;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(168px, 52vw) minmax(120px, 38vw) auto;
+  }
+  .film .shot:first-child { grid-column: 1 / -1; }
+  .film-label {
+    position: static;
+    grid-column: 1 / -1;
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    padding: 8px 10px;
+  }
   .panel { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .panel::before { grid-column: span 1; }
   .panel h3,
