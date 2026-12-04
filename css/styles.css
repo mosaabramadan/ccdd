@@ -389,6 +389,8 @@ footer p { max-width: 90ch; }
   vertical-align: bottom;
   padding-bottom: 0.12em;
   margin-bottom: -0.12em;
+  padding-right: 0.14em;
+  margin-right: -0.14em;
 }
 
 .mask .word { display: inline-block; }
