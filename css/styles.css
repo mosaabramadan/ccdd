@@ -167,7 +167,6 @@ section {
   color: var(--accent);
 }
 
-.arrow { font-size: 0.35em; letter-spacing: 0; }
 
 .film {
   display: grid;
@@ -333,6 +332,16 @@ footer a { color: var(--accent); }
 
 footer p { max-width: 90ch; }
 
+.credits { margin: 0 0 16px; }
+
+.credits summary {
+  cursor: pointer;
+  width: fit-content;
+  font-weight: bold;
+}
+
+.credits p { margin-top: 10px; }
+
 .footer-row {
   display: flex;
   justify-content: space-between;
@@ -385,14 +394,12 @@ footer p { max-width: 90ch; }
 .mask .word { display: inline-block; }
 
 html.js .headline-line .word,
-html.js .headline-line .arrow,
 html.js .mask .word,
 html.js .eyebrow span {
   transform: translateY(110%);
 }
 
 html.js .hero.is-in .word,
-html.js .hero.is-in .arrow,
 html.js .is-in .mask .word,
 html.js .is-in .eyebrow span {
   transform: none;
@@ -478,7 +485,6 @@ html.js .hero.is-in .shot {
     justify-content: flex-start;
     gap: 0.35em;
   }
-  .arrow { font-size: 0.42em; }
   .film {
     aspect-ratio: auto;
     grid-template-columns: 1fr 1fr;
@@ -519,7 +525,6 @@ html.js .hero.is-in .shot {
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   html.js .headline-line .word,
-  html.js .headline-line .arrow,
   html.js .mask .word,
   html.js .eyebrow span,
   html.js .hero.is-in .word,
